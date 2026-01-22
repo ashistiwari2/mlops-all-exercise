@@ -1,0 +1,15 @@
+[submodule "Intent-classifier-model"]
+	path = Intent-classifier-model
+	url = https://github.com/ashistiwari2/mlops-all-exercise.git
+[submodule "Intent-classifier-model_kubernetes"]
+	path = Intent-classifier-model_kubernetes
+	url = https://github.com/ashistiwari2/mlops-all-exercise.git
+[submodule "Intent-classifier-model_main"]
+	path = Intent-classifier-model_main
+	url = https://github.com/ashistiwari2/mlops-all-exercise.git
+[submodule "Intent-classifier-model_virtual-machine"]
+	path = Intent-classifier-model_virtual-machine
+	url = https://github.com/ashistiwari2/mlops-all-exercise.git
+[submodule "Wine-Prediction-Model"]
+	path = Wine-Prediction-Model
+	url = https://github.com/ashistiwari2/mlops-all-exercise.git
